@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Admin Login | School Area System</title>
 
+    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -17,105 +19,161 @@
 
 <body>
 
-<header class="login-navbar">
-    <a href="./index.html" class="brand">
-        <span class="brand-icon">✦</span>
-        <span>SCHOOL AREA <strong>SYSTEM</strong></span>
-    </a>
+    <!-- Navbar -->
+    <header class="login-navbar">
 
-    <a href="./index.html" class="back-home">← กลับหน้าหลัก</a>
-</header>
+        <a href="./index.html" class="brand">
+            <span class="brand-icon">✦</span>
+            <span>SCHOOL AREA <strong>SYSTEM</strong></span>
+        </a>
 
-<main class="login-wrapper">
+        <a href="./index.html" class="back-home">
+            ← กลับหน้าหลัก
+        </a>
 
-    <div class="login-decoration decoration-one"></div>
-    <div class="login-decoration decoration-two"></div>
+    </header>
 
-    <section class="login-card">
+    <!-- Main -->
+    <main class="login-wrapper">
 
-        <div class="login-top">
-            <div class="admin-icon">♜</div>
-            <div class="system-label">SECURE ADMIN ACCESS</div>
+        <div class="login-decoration decoration-one"></div>
+        <div class="login-decoration decoration-two"></div>
 
-            <h1>ADMIN <span>LOGIN</span></h1>
-            <p>เข้าสู่ระบบผู้ดูแลเขตพื้นที่โรงเรียน</p>
-        </div>
+        <!-- Login Card -->
+        <section class="login-card">
 
-        <div class="login-divider">
-            <span></span>
-            <small>AUTHENTICATION</small>
-            <span></span>
-        </div>
+            <div class="login-top">
 
-        <form id="loginForm">
+                <div class="admin-icon">♜</div>
 
-            <div class="form-group">
-                <label for="username">ชื่อผู้ใช้</label>
-
-                <div class="input-wrapper">
-                    <span class="input-icon">◈</span>
-
-                    <input
-                        type="text"
-                        id="username"
-                        name="username"
-                        placeholder="กรอกชื่อผู้ใช้"
-                        autocomplete="username"
-                        maxlength="100"
-                        required
-                    >
+                <div class="system-label">
+                    SECURE ADMIN ACCESS
                 </div>
+
+                <h1>
+                    ADMIN <span>LOGIN</span>
+                </h1>
+
+                <p>
+                    เข้าสู่ระบบผู้ดูแลเขตพื้นที่โรงเรียน
+                </p>
+
             </div>
 
-            <div class="form-group">
-                <label for="password">รหัสผ่าน</label>
-
-                <div class="input-wrapper">
-                    <span class="input-icon">⌑</span>
-
-                    <input
-                        type="password"
-                        id="password"
-                        name="password"
-                        placeholder="กรอกรหัสผ่าน"
-                        autocomplete="current-password"
-                        maxlength="200"
-                        required
-                    >
-
-                    <button
-                        type="button"
-                        class="toggle-password"
-                        id="togglePassword"
-                    >แสดง</button>
-                </div>
+            <!-- Divider -->
+            <div class="login-divider">
+                <span></span>
+                <small>AUTHENTICATION</small>
+                <span></span>
             </div>
 
-            <button type="submit" class="login-button" id="loginButton">
-                <span id="buttonText">เข้าสู่ระบบ</span>
-                <span class="button-arrow">→</span>
-            </button>
+            <!-- Login Form -->
+            <form id="loginForm">
 
-            <p id="loginMessage" class="login-message" aria-live="polite"></p>
+                <!-- Username -->
+                <div class="form-group">
 
-        </form>
+                    <label for="username">
+                        ชื่อผู้ใช้
+                    </label>
 
-        <div class="login-security">
-            <span>◆</span>
-            SECURE ADMIN AREA
-            <span>◆</span>
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">◈</span>
+
+                        <input
+                            type="text"
+                            id="username"
+                            name="username"
+                            placeholder="กรอกชื่อผู้ใช้"
+                            autocomplete="username"
+                            maxlength="100"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+                <!-- Password -->
+                <div class="form-group">
+
+                    <label for="password">
+                        รหัสผ่าน
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <span class="input-icon">⌑</span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="กรอกรหัสผ่าน"
+                            autocomplete="current-password"
+                            maxlength="200"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            id="togglePassword"
+                        >
+                            แสดง
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Login Button -->
+                <button
+                    type="submit"
+                    class="login-button"
+                    id="loginButton"
+                >
+
+                    <span id="buttonText">
+                        เข้าสู่ระบบ
+                    </span>
+
+                    <span class="button-arrow">
+                        →
+                    </span>
+
+                </button>
+
+                <!-- Message -->
+                <p
+                    id="loginMessage"
+                    class="login-message"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+            <!-- Security -->
+            <div class="login-security">
+
+                <span>◆</span>
+                SECURE ADMIN AREA
+                <span>◆</span>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <div class="login-footer">
+            SCHOOL AREA CHECK SYSTEM © 2026
         </div>
 
-    </section>
+    </main>
 
-    <div class="login-footer">
-        SCHOOL AREA CHECK SYSTEM © 2026
-    </div>
-
-</main>
-
-<!-- JavaScript -->
-<script src="./assets/js/login.js"></script>
+    <!-- JavaScript -->
+    <script src="./assets/js/login.js"></script>
 
 </body>
 </html>
